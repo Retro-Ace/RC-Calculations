@@ -1,0 +1,8 @@
+{
+  "slug": "top-speed",
+  "title": "Top Speed Calculator",
+  "legacyPage": "top_speed.html",
+  "section": "drivetrain-speed",
+  "kind": "calculator",
+  "status": "planned"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "solver",
+  "title": "Random Parameter Solver",
+  "legacyPage": "solver.html",
+  "section": "drivetrain-speed",
+  "kind": "calculator",
+  "status": "planned"
+}

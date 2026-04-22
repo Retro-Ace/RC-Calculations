@@ -1,0 +1,8 @@
+{
+  "slug": "gear-calc",
+  "title": "Gear Parameter Calculator",
+  "legacyPage": "gear_calc.html",
+  "section": "drivetrain-speed",
+  "kind": "calculator",
+  "status": "planned"
+}

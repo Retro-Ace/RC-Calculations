@@ -1,0 +1,8 @@
+{
+  "slug": "led",
+  "title": "LED Calculator",
+  "legacyPage": "led.html",
+  "section": "power-electronics",
+  "kind": "calculator",
+  "status": "planned"
+}

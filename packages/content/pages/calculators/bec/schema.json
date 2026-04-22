@@ -1,0 +1,8 @@
+{
+  "slug": "bec",
+  "title": "BEC Calculator",
+  "legacyPage": "bec.html",
+  "section": "power-electronics",
+  "kind": "calculator",
+  "status": "planned"
+}

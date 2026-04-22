@@ -1,0 +1,8 @@
+{
+  "slug": "rollout-ratio",
+  "title": "Rollout Ratio Calculator",
+  "legacyPage": "rollout_ratio.html",
+  "section": "drivetrain-speed",
+  "kind": "calculator",
+  "status": "planned"
+}

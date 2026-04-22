@@ -1,0 +1,21 @@
+{
+  "name": "rc-calculations",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @rc/web",
+    "build": "npm run build --workspace @rc/web",
+    "lint": "npm run lint --workspace @rc/web",
+    "typecheck": "npm run typecheck --workspace @rc/web",
+    "test": "npm run test --workspaces --if-present",
+    "scaffold:calculators": "node ./scripts/generate-calculator-scaffolds.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
+

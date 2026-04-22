@@ -1,0 +1,20 @@
+legacy_page,new_slug,content_type,section,extraction_status,formula_verified,technical_reviewed,notes_status,unresolved_issues
+car_setup.html,car-setup,calculator,setup-handling,planned,no,no,planned,Need verified baseline formulas and motor recommendation assumptions
+top_speed.html,top-speed,calculator,drivetrain-speed,planned,no,no,planned,Need parity fixtures for loaded KV and torque outputs
+speed_amp.html,speed-amp,calculator,drivetrain-speed,planned,no,no,planned,Need original source assumptions documented
+rollout_ratio.html,rollout-ratio,calculator,drivetrain-speed,planned,no,no,planned,Need known-answer test cases
+solver.html,solver,calculator,drivetrain-speed,planned,no,no,planned,Need blank-field rules documented
+gear_calc.html,gear-calc,calculator,drivetrain-speed,planned,no,no,planned,Need shaft distance formula verification
+scalespeed.html,scale-speed,calculator,drivetrain-speed,planned,no,no,planned,Need exact scale-speed equation confirmed
+bec.html,bec,calculator,power-electronics,planned,no,no,planned,Need thermal assumptions and output modes
+wire_resistance.html,wire-resistance,calculator,power-electronics,planned,no,no,planned,Need AWG table provenance
+led.html,led,calculator,power-electronics,planned,no,no,planned,Need resistor-layout permutations documented
+nospark.html,no-spark,calculator,power-electronics,planned,no,no,planned,Need safety note handling for Castle Mamba exception
+lipo.html,lipo-wiring,wiring,power-electronics,planned,no,no,planned,Need diagram source data and balance lead views
+wiring.html,system-wiring,wiring,power-electronics,planned,no,no,planned,Need all diagram variations captured
+chargercalc.html,charger,calculator,power-electronics,planned,no,no,planned,Need supply output table behavior
+oil_mixer.html,oil-mixer,calculator,power-electronics,planned,no,no,planned,Need mixture formula review
+shocks.html,shocks,reference-table,setup-handling,planned,n/a,no,planned,Need dimension table extraction
+dogbones.html,dogbones,reference-table,setup-handling,planned,n/a,no,planned,Need dimension table extraction
+radio.html,radio-explainer,guide,reference,planned,n/a,no,planned,Need longform content migration
+

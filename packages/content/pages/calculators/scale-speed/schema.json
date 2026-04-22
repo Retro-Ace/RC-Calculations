@@ -1,0 +1,8 @@
+{
+  "slug": "scale-speed",
+  "title": "Scale Speed Calculator",
+  "legacyPage": "scalespeed.html",
+  "section": "drivetrain-speed",
+  "kind": "calculator",
+  "status": "planned"
+}

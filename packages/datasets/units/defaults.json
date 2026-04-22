@@ -1,0 +1,7 @@
+{
+  "battery_voltage_default": 7.4,
+  "electrical_efficiency_default_percent": 85,
+  "tire_ballooning_default_inches": 0,
+  "drag_coefficient_default": 1
+}
+
